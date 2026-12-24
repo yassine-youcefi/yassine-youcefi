@@ -49,15 +49,6 @@
 - Shipping LangGraph property-discovery agents and the Skyloov MCP server, which exposes the portal to external AI agents.
 - Owning the architecture underneath: Python microservices on AWS and Kubernetes, with Elasticsearch search and Redis for real-time workloads.
 
-### Results
-
-| | |
-|---|---|
-| **4M+** | monthly visits on the platform I lead |
-| **50%** | AWS cost reduction while running the EKS cluster and its supporting services |
-| **< 800 ms** | voice-to-voice latency on streaming voice agents built with Pipecat over SIP and WebRTC |
-| **4 clients** | enterprise voice and chat agents in telecom and government, each taken from scoping to production in about 2 weeks |
-
 ### Stack
 
 | | |
